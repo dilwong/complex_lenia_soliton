@@ -299,7 +299,7 @@ would obey the source-free continuity equation
 ```math
 \partial_t\rho+\nabla\cdot\mathbf j=0,
 \qquad
-\mathbf j=0.2\,\operatorname{Im}(\psi^*\nabla\psi).
+\mathbf j=0.2\,\mathrm{Im}(\psi^*\nabla\psi).
 ```
 
 Thus, the phase response changes phase and redirects density current without directly
